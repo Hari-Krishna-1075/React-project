@@ -1,0 +1,145 @@
+/* ===== Basic Reset ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #1e1e1e;
+  color: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* ===== Calculator Container ===== */
+.calculator {
+  background: rgba(255, 255, 255, 0.05); /* glassy effect */
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.5);
+  text-align: center;
+  width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calculator:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* ===== Display Screen ===== */
+.display {
+  width: 100%;
+  padding: 14px;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 12px;
+  text-align: right;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  box-shadow: inset 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+/* ===== Buttons Grid ===== */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+/* ===== Buttons (Glassy + Floating) ===== */
+button {
+  padding: 18px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Gradient Buttons ===== */
+.equals {
+  background: linear-gradient(135deg, #00b894, #00cec9);
+}
+
+.equals:hover {
+  box-shadow: 0 0 15px #00cec9, 0 0 25px #00b894;
+}
+
+.clear {
+  grid-column: span 4;
+  background: linear-gradient(135deg, #d63031, #e17055);
+}
+
+.clear:hover {
+  box-shadow: 0 0 15px #e17055, 0 0 25px #d63031;
+}
+
+/* ===== Numbers and Operators Gradient Variants ===== */
+button:nth-child(1),
+button:nth-child(2),
+button:nth-child(3),
+button:nth-child(5),
+button:nth-child(6),
+button:nth-child(7),
+button:nth-child(9),
+button:nth-child(10),
+button:nth-child(11),
+button:nth-child(13),
+button:nth-child(14),
+button:nth-child(15) {
+  background: linear-gradient(135deg, #6c5ce7, #a29bfe);
+}
+
+button:nth-child(4),
+button:nth-child(8),
+button:nth-child(12),
+button:nth-child(16) {
+  background: linear-gradient(135deg, #fd79a8, #e84393);
+}
+
+button:hover:nth-child(1),
+button:hover:nth-child(2),
+button:hover:nth-child(3),
+button:hover:nth-child(5),
+button:hover:nth-child(6),
+button:hover:nth-child(7),
+button:hover:nth-child(9),
+button:hover:nth-child(10),
+button:hover:nth-child(11),
+button:hover:nth-child(13),
+button:hover:nth-child(14),
+button:hover:nth-child(15) {
+  box-shadow: 0 0 15px #a29bfe, 0 0 25px #6c5ce7;
+}
+
+button:hover:nth-child(4),
+button:hover:nth-child(8),
+button:hover:nth-child(12),
+button:hover:nth-child(16) {
+  box-shadow: 0 0 15px #e84393, 0 0 25px #fd79a8;
+}
